@@ -5,6 +5,6 @@ const button = document.getElementById("Apply-button");
 button.addEventListener("click", function () {
 
     // Step 3: Show a message when button is clicked
-    alert("Congratulations! JavaScript is now working.");
+    alert("Congratulations GOPI! JavaScript is now working.");
 
 });
